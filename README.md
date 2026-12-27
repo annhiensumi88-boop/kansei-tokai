@@ -1,2 +1,2 @@
 # kansei-tokai
-kansei tokai-utau from vitrual melody
+kansei tokai-utau from vitrual melody. 
