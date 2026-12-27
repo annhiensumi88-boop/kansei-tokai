@@ -17,3 +17,9 @@ Cheerful, Energetic, Playful, Mischievous, Teasing, Friendly.
 ## Origin
 
 Originally created as a Christmas joke character, Kansei Tokai later became an official UTAU Singer in VIRTUAL MELODY.
+## Voicebank Information
+
+- Voicebank Name: Kansei Tokai
+- Voice Provider: Mayo Oyamano
+- Type: UTAU
+- Status: Not released
