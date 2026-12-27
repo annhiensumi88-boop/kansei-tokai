@@ -23,3 +23,6 @@ Originally created as a Christmas joke character, Kansei Tokai later became an o
 - Voice Provider: Mayo Oyamano
 - Type: UTAU
 - Status: Not released
+## Voicebank Download
+
+Coming Soon!
